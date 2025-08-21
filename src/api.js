@@ -1,4 +1,4 @@
-export const BASEURL = "http://localhost:8080/cicd/";
+export const BASEURL = "http://localhost:8080/Calc/";
 export function callApi(reqmethod, url, data, responseHandler)
 {
     let options = "";
